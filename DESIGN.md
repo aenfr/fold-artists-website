@@ -146,7 +146,7 @@ Breakpoints 1240 · 1024 · 860 (nav) · 760 (1-col, light canvas) · 480. Touch
 | `/contact/` | H1 "Let's talk." | Home closing copy + form spec |
 
 ## Open items
-Applications copy (draft) · Ánfer's role/city · Rob/Ulf bios not marked approved · Silvia Montello bio missing · keep Phil Wiser? · real photos (monograms until then) · contact email (placeholder info@foldartists.com) · production domain is https://foldartists.com (set 2026-11-20) · gate on ⇒ pages carry `noindex` until it comes off.
+Applications copy (draft) · Ánfer's role/city · Rob/Ulf bios not marked approved · Silvia Montello bio missing · keep Phil Wiser? · real photos (monograms until then) · contact email is info@foldmgt.com (set 2026-11-30) · production domain is https://foldartists.com (set 2026-11-20) · gate on ⇒ pages carry `noindex` until it comes off.
 
 ---
 
@@ -167,3 +167,4 @@ Applications copy (draft) · Ánfer's role/city · Rob/Ulf bios not marked appro
 - 2026-11-20: applied Eric's copy edits from Asana task 'updates to website - post them here' (nav label, Home, LUMINA); typos corrected. Home H1 now runs 4 lines at 1440px (longer question); CTA still above the fold.
 - 2026-11-20: logo gold read olive once dimmed on near-black; changed to a cleaner warm yellow #FFC21A (was #DEB014) and eased dimming (nav 90%, footer 80%, gate 90%).
 - 2026-11-30: added /royalty/ (AI Influence Royalty) as its own nav section, rebuilt from Eric's three scenario diagrams as HTML flows, with no third-party logos or named platforms. Nav now collapses below 1180px (six links). LinkedIn photos for Rob Dickins, Phil Wiser and Anfer per Eric ('just use their LinkedIn photos').
+- 2026-11-30: contact form mailto switched to info@foldmgt.com (foldartists.com has no MX records, so info@foldartists.com would bounce).
