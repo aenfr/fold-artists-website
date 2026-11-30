@@ -233,7 +233,7 @@
   });
 
   /* ---------- Contact form (mailto fallback) ---------- */
-  var CONTACT_EMAIL = 'info@foldartists.com'; // TODO: confirm address, or swap for a form endpoint
+  var CONTACT_EMAIL = 'info@foldmgt.com'; // foldartists.com has no MX records; mail goes to the foldmgt.com Google Workspace
   var form = document.getElementById('briefing-form');
   if (form) {
     var params = new URLSearchParams(location.search);
