@@ -159,7 +159,7 @@ a:hover { color: var(--signal-hover); }
 .nav-open .nav-toggle span::before { transform: translateY(6px) rotate(45deg); }
 .nav-open .nav-toggle span::after { transform: translateY(-6px) rotate(-45deg); }
 
-@media (max-width: 860px) {
+@media (max-width: 1180px) {
   .nav-toggle { display: inline-flex; }
   .nav-links {
     position: fixed; inset: 64px 0 0 0; z-index: 99;
@@ -413,3 +413,46 @@ fieldset.field { border: 0; margin: 0; padding: 0; min-width: 0; }
 .rows p { max-width: 38rem; }
 .card-title .dim { color: var(--ink-3); font-weight: 500; }
 @media (max-width: 760px) { .rows > article { grid-template-columns: 1fr; } }
+
+/* ---------- AI Influence Royalty: flow diagram (HTML, no images) ---------- */
+.royalty-tag { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 8px; }
+.royalty-name { color: var(--ink); font-weight: 800; font-size: 1.75rem; letter-spacing: -0.03em; }
+.royalty-note { font: 500 var(--micro)/1.4 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--ink-2); }
+.flow-wrap { margin: 0; }
+.flow { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 0; counter-reset: none; }
+.flow-node {
+  position: relative; padding: 18px 16px 18px; margin-right: 22px;
+  border: 1px solid var(--line); border-radius: 12px; background: var(--surface);
+  display: flex; flex-direction: column; gap: 6px; min-height: 120px;
+}
+.flow-node:last-child { margin-right: 0; }
+.flow-node:not(:last-child)::after {
+  content: ""; position: absolute; top: 50%; right: -18px; width: 14px; height: 1px; background: var(--line-strong);
+}
+.flow-node:not(:last-child)::before {
+  content: ""; position: absolute; top: calc(50% - 3px); right: -18px; width: 6px; height: 6px;
+  border-top: 1px solid var(--line-strong); border-right: 1px solid var(--line-strong); transform: rotate(45deg);
+}
+.flow-title { color: var(--ink); font-size: 0.875rem; font-weight: 600; line-height: 1.3; }
+.flow-sub { color: var(--ink-3); font-size: 0.75rem; line-height: 1.45; }
+.flow-node.to { border-color: var(--line-strong); }
+.flow-node.from { background: var(--surface-hover); border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.flow-node.to.from { box-shadow: inset 0 0 0 1px var(--ink); }
+.flow-node.to::marker { content: none; }
+.flow-cap { margin-top: 16px; font: 500 var(--micro)/1.6 var(--mono); letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
+.flow-key { display: inline-block; width: 10px; height: 10px; border-radius: 3px; vertical-align: -1px; margin-right: 4px; }
+.from-key { background: var(--surface-hover); box-shadow: inset 0 0 0 1px var(--ink); }
+.to-key { border: 1px solid var(--line-strong); background: var(--surface); }
+@media (max-width: 1100px) {
+  .flow { grid-template-columns: repeat(4, minmax(0, 1fr)); row-gap: 22px; }
+  .flow-node:nth-child(4n)::after, .flow-node:nth-child(4n)::before { display: none; }
+  .flow-node:nth-child(4n) { margin-right: 0; }
+}
+@media (max-width: 640px) {
+  .flow { grid-template-columns: 1fr; row-gap: 18px; }
+  .flow-node { margin-right: 0; min-height: 0; }
+  .flow-node:not(:last-child)::after { top: auto; bottom: -14px; right: auto; left: 24px; width: 1px; height: 10px; }
+  .flow-node:not(:last-child)::before { top: auto; bottom: -15px; right: auto; left: 21px; transform: rotate(135deg); }
+  .flow-node:nth-child(4n)::after, .flow-node:nth-child(4n)::before { display: block; }
+  .flow-node:last-child::after, .flow-node:last-child::before { display: none; }
+}
