@@ -464,3 +464,6 @@ fieldset.field { border: 0; margin: 0; padding: 0; min-width: 0; }
 .rdiag { display: block; width: 100%; min-width: 880px; height: auto; font-family: inherit; }
 .rdiag-hint { display: none; }
 @media (max-width: 960px) { .rdiag-hint { display: inline; } }
+/* top-aligned split: title and first paragraph start on the same line */
+.split.top { align-items: start; }
+.split.top .text { align-content: start; padding-top: .35rem; }
