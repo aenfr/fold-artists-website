@@ -456,3 +456,11 @@ fieldset.field { border: 0; margin: 0; padding: 0; min-width: 0; }
   .flow-node:nth-child(4n)::after, .flow-node:nth-child(4n)::before { display: block; }
   .flow-node:last-child::after, .flow-node:last-child::before { display: none; }
 }
+
+/* ---------- AI Influence Royalty: scenario diagrams (inline SVG, Eric's layout in site palette) ---------- */
+.rdiag-wrap { margin: 0; }
+.rdiag-scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg); padding: clamp(12px, 2vw, 28px); -webkit-overflow-scrolling: touch; }
+.rdiag-scroll:focus-visible { outline: 2px solid var(--signal); outline-offset: 3px; }
+.rdiag { display: block; width: 100%; min-width: 880px; height: auto; font-family: inherit; }
+.rdiag-hint { display: none; }
+@media (max-width: 960px) { .rdiag-hint { display: inline; } }
