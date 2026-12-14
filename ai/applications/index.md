@@ -66,4 +66,4 @@ From the first licensing conversation to the royalty statement.
 
 Source page: https://foldartists.com/applications/
 
-Last updated: 2026-12-09
+Last updated: 2026-12-08

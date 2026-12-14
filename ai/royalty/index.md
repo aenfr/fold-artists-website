@@ -94,4 +94,4 @@ No. Rates, eligibility, payment obligations and allocation decisions belong to m
 
 Source page: https://foldartists.com/royalty/
 
-Last updated: 2026-12-09
+Last updated: 2026-12-08
