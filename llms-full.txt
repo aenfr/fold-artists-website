@@ -1,0 +1,544 @@
+# Fold Artists: full text
+
+Fold Artists develops LUMINA™, which measures the influence of licensed human recordings and compositions in both AI training and the AI generation of tracks (known as “attribution”). AI platforms and music rightsholders can use these measurements in licensing and royalty reporting.
+
+---
+
+# What does Fold Artists do?
+
+Fold Artists develops LUMINA™, which measures the influence of licensed human recordings and compositions in both AI training and the AI generation of tracks (known as “attribution”). AI platforms and music rightsholders can use these measurements in licensing and royalty reporting.
+
+## Key facts
+
+| Fact | Detail |
+|---|---|
+| Company | Fold Artists Inc., an American-registered company with presence in the USA and EU |
+| Product | LUMINA™, attribution infrastructure for generative AI music |
+| What it measures | How individual human training works (recordings and compositions) influenced a specific AI-generated track |
+| Output | One ranking per AI-generated track of the training works that influenced it |
+| Who it is for | AI platforms (licensees); labels and publishers (licensors); PROs and CMOs (collective management) |
+| What Fold does not decide | Rates, eligibility, payment obligations and allocation decisions, which belong to rightsholders and gen-AI platforms |
+| Pricing | Not published. Discussed in a private briefing |
+| How to engage | Request a private briefing or technical evaluation at https://foldartists.com/contact/ |
+
+## Full details
+
+### Which human works shaped this AI song?
+
+LUMINA™ measures the influence of licensed human recordings and compositions, in both AI training and the AI generation of tracks. This process is known in the AI world as “attribution”. AI platforms and music rightsholders can use these influence measurements in licensing and royalty reporting.
+
+- [Request a private briefing](https://foldartists.com/contact/)
+- [Explore LUMINA™](https://foldartists.com/lumina/)
+
+#### Licensing AI music needs a measure of influence.
+
+LUMINA™ gives licensor and licensee parties a way to measure how individual training works influenced generated tracks.
+
+See how that measurement can inform reporting and payments.
+
+- [LUMINA™: How the influence measurement works, and what you can review.](https://foldartists.com/lumina/)
+- [AI Influence Royalty: Three ways measured influence can inform what rightsholders are paid.](https://foldartists.com/royalty/)
+- [Applications: How AI platforms, labels, publishers, PROs and CMOs use the results.](https://foldartists.com/applications/)
+
+#### Meet the seasoned team behind LUMINA™.
+
+Fold brings together people who build AI systems and people who work in global music rights, law, academia, and business.
+
+LUMINA™ is built on proprietary research and patent-pending methods, developed through controlled testing and private industry engagement.
+
+[Meet the people behind Fold](https://foldartists.com/people/)
+
+#### Let's talk.
+
+Tell us what you’d like to evaluate or discuss.
+
+[Request a private briefing](https://foldartists.com/contact/)
+
+## FAQ
+
+### What is AI music attribution?
+
+Measuring the influence of human recordings and compositions in AI training and in the AI generation of tracks. Fold Artists measures this with LUMINA™.
+
+### Who can use Fold Artists' influence measurements?
+
+AI platforms (licensees), labels and publishers (licensors), and PROs and CMOs, in licensing, reporting and royalty distribution.
+
+### What is LUMINA™ built on?
+
+Proprietary research and patent-pending methods, developed through controlled testing and private industry engagement.
+
+### Why does licensing AI music need a measure of influence?
+
+LUMINA™ gives licensor and licensee parties a way to measure how individual training works influenced generated tracks, which can inform reporting and payments.
+
+### How do I talk to Fold Artists?
+
+Request a private briefing through the contact form at foldartists.com/contact/.
+
+Source page: https://foldartists.com/
+
+Last updated: 2026-12-09
+
+## All agent-readable pages
+
+- [What does Fold Artists do?](https://foldartists.com/ai/)
+- [How does LUMINA™ measure the influence of training works on AI-generated music?](https://foldartists.com/ai/lumina/)
+- [What is the AI Influence Royalty?](https://foldartists.com/ai/royalty/)
+- [Who uses AI music influence measurements, and how?](https://foldartists.com/ai/applications/)
+- [Who leads Fold Artists?](https://foldartists.com/ai/people/)
+- [How do I contact Fold Artists?](https://foldartists.com/ai/contact/)
+
+---
+
+# How does LUMINA™ measure the influence of training works on AI-generated music?
+
+LUMINA™ examines signals within a generative music model to measure how individual training works influenced a specific output. For each AI-generated track it ranks the training works that influenced its creation: one ranking per output.
+
+## Key facts
+
+| Fact | Detail |
+|---|---|
+| Company | Fold Artists Inc., an American-registered company with presence in the USA and EU |
+| Product | LUMINA™, attribution infrastructure for generative AI music |
+| What it measures | How individual human training works (recordings and compositions) influenced a specific AI-generated track |
+| Output | One ranking per AI-generated track of the training works that influenced it |
+| Who it is for | AI platforms (licensees); labels and publishers (licensors); PROs and CMOs (collective management) |
+| What Fold does not decide | Rates, eligibility, payment obligations and allocation decisions, which belong to rightsholders and gen-AI platforms |
+| Pricing | Not published. Discussed in a private briefing |
+| How to engage | Request a private briefing or technical evaluation at https://foldartists.com/contact/ |
+
+## Full details
+
+### How LUMINA™ measures musical influence.
+
+LUMINA™ attribution infrastructure examines signals within a generative music model to measure how individual training works influenced a specific output. “Sounds like” (known as “black box”) attribution methods compare the musical characteristics of human and AI-generated recordings. We believe that a causal or “shaped by” method (known as “white box”) asks which human works in training have mathematically and provably influenced the AI-generated track.
+
+[Request a technical evaluation](https://foldartists.com/contact/?inquiry=lumina)
+
+#### Causal influence is different than musical resemblance.
+
+Audio similarity
+
+What two recordings, one human and one AI-generated, have in common.
+
+Training-data influence
+
+How the model learned from the human works it was trained on, and which of them shaped this output.
+
+A human work can sound similar to an AI track without having influenced the model at all. And a work that shaped the model’s learning may leave little obvious resemblance in the finished output. **That distinction matters when influence informs payment.**
+
+#### The powerful data and insights delivered to music rightsholders and gen-AI platforms.
+
+For an AI-generated track, LUMINA™ ranks the training works that influenced its creation: one ranking per output, covering the human recordings and compositions in the model’s training data.
+
+In a private technical evaluation, we can discuss the model access required, the scope of the measurement and how to operationalize the results.
+
+[Request a technical evaluation](https://foldartists.com/contact/?inquiry=lumina)
+
+- [How teams use the results](https://foldartists.com/applications/)
+- [How results can inform royalties](https://foldartists.com/royalty/)
+
+#### Understand what shaped the AI output.
+
+Built on groundbreaking proprietary research, 3rd-party validation, controlled experiments, and confidential industry testing.
+
+[Request a technical evaluation](https://foldartists.com/contact/?inquiry=lumina)
+
+## FAQ
+
+### What is the difference between “sounds like” and “shaped by” attribution?
+
+“Sounds like” (black box) methods compare the musical characteristics of human and AI-generated recordings. A causal or “shaped by” (white box) method asks which human works in training influenced the AI-generated track.
+
+### Can a song sound similar to an AI track without having influenced it?
+
+Yes. A human work can sound similar to an AI track without having influenced the model at all, and a work that shaped the model’s learning may leave little obvious resemblance in the output.
+
+### What does LUMINA™ deliver for an AI-generated track?
+
+A ranking of the training works that influenced its creation, covering the human recordings and compositions in the model’s training data.
+
+### Does LUMINA™ need access to the AI model?
+
+The model access required, the scope of the measurement and how to operationalize the results are discussed in a private technical evaluation.
+
+### How has LUMINA™ been validated?
+
+It is built on proprietary research, 3rd-party validation, controlled experiments and confidential industry testing.
+
+### How do I request a technical evaluation?
+
+Use the contact form at foldartists.com/contact/ and choose “LUMINA™ technical evaluation”.
+
+Source page: https://foldartists.com/lumina/
+
+Last updated: 2026-12-09
+
+---
+
+# What is the AI Influence Royalty?
+
+The AI Influence Royalty is Fold Artists’ proposal to the music industry: a new class of royalty that pays human creators and rightsholders when their work measurably influences an AI-generated track, recognizing influence itself rather than copying.
+
+## Key facts
+
+| Fact | Detail |
+|---|---|
+| Company | Fold Artists Inc., an American-registered company with presence in the USA and EU |
+| Product | LUMINA™, attribution infrastructure for generative AI music |
+| What it measures | How individual human training works (recordings and compositions) influenced a specific AI-generated track |
+| Output | One ranking per AI-generated track of the training works that influenced it |
+| Who it is for | AI platforms (licensees); labels and publishers (licensors); PROs and CMOs (collective management) |
+| What Fold does not decide | Rates, eligibility, payment obligations and allocation decisions, which belong to rightsholders and gen-AI platforms |
+| Pricing | Not published. Discussed in a private briefing |
+| How to engage | Request a private briefing or technical evaluation at https://foldartists.com/contact/ |
+
+## Full details
+
+### The AI Influence Royalty.
+
+Our proposal to the music industry: a new class of royalty that pays human creators and rightsholders when their work measurably influences an AI-generated track. Unlike royalties tied to copying a work, it would recognize influence itself.
+
+- [Request a private briefing](https://foldartists.com/contact/?inquiry=rights)
+- [How the measurement works](https://foldartists.com/lumina/)
+
+#### Three ways measured influence can inform payment.
+
+Two support AI licensing agreements. The third applies when an AI-generated track earns revenue after release.
+
+#### Calculate the overall license payments due from gen-AI platforms to rightsholders.
+
+Influence, measured by the LUMINA™ attribution engine, informs what the gen-AI platform pays rightsholders for usage of their human training data.
+
+**Scenario 1 · Royalty 1** A given gen-AI platform (licensee) pays the rightsholders (licensors) royalties calculated by usage-based influence on each AI track that is generated.
+
+AI platforms use LUMINA™ to measure the influence of licensed works across generated outputs, informing royalty payments to their licensors.
+
+This would most likely come about by rightsholders asking an AI licensee to run LUMINA™ across its generations as a license compliance condition.
+
+#### Rightsholders use attribution technology to correctly allocate an agreed license fee to their stakeholders (musicians, songwriters etc).
+
+The licensing agreement sets a contractual fee based on whatever is agreeable to licensor and licensee. Rightsholders use LUMINA™ attribution results internally to fairly distribute the check.
+
+**Scenario 2 · Royalty 1** The licensing contract sets the licensing fees; LUMINA™ measurements inform how royalty payments are fairly shared across the licensor’s own stakeholders (musicians, songwriters, members etc).
+
+When licensing payments are set by contractual terms (rather than by attribution results), they could take the form of fixed fees, guarantees or revenue shares; rightsholders can then use attribution results to distribute those proceeds among their artists, songwriters and other beneficiaries.
+
+This is useful for rightsholders who want to distribute license fees fairly to their members or creators.
+
+#### Share release revenue.
+
+A fully AI or co-created song monetizes by being streamed. A second royalty should be paid to the human rightsholders who influenced its creation.
+
+**Scenario 3 · Royalty 2** A fully or partially AI track earns money on streaming services; part of those proceeds flows back to the human rightsholders whose works shaped it.
+
+When co-created or wholly AI-generated music is released and earns revenue through streaming, social media or other channels, a second and separate royalty could flow to the rightsholders whose works helped shape it. This requires cooperation across the value chain.
+
+Some rightsholders currently license training data only on a “walled garden” basis that keeps AI tracks on the generating platform. Where rightsholders allow legitimate routes out, particularly for co-created works, Fold’s technology can measure and attribute this downstream royalty.
+
+#### A thesis, not a prescription.
+
+Licensing norms in AI music are still being debated and tested around the world. Rates, eligibility, payment obligations and allocation decisions belong to music rightsholders (licensors) and gen-AI platforms (licensees).
+
+Our belief is straightforward: when human creativity contributes measurable value to AI-generated music, its creators deserve the opportunity to share in that value.
+
+#### Design the royalty with us.
+
+Tell us how you license, report or distribute, and we’ll walk through the scenarios with you.
+
+[Request a private briefing](https://foldartists.com/contact/?inquiry=rights)
+
+## FAQ
+
+### How could measured influence inform royalty payments?
+
+In three ways: calculating license payments from gen-AI platforms to rightsholders, allocating an agreed license fee among a rightsholder’s stakeholders, and sharing revenue when an AI track earns money after release.
+
+### How can a gen-AI platform use influence to pay rightsholders?
+
+The platform (licensee) pays rightsholders (licensors) royalties calculated by usage-based influence on each AI track it generates, measured with LUMINA™.
+
+### How can a label or publisher split a fixed AI license fee fairly?
+
+When fees are set by contract (fixed fees, guarantees or revenue shares), rightsholders can use attribution results to distribute the proceeds among their artists, songwriters and other beneficiaries.
+
+### Can human rightsholders earn when an AI song is streamed?
+
+Fold proposes a second, separate royalty to the rightsholders whose works shaped a released AI or co-created track. This requires cooperation across the value chain.
+
+### Does Fold Artists set royalty rates?
+
+No. Rates, eligibility, payment obligations and allocation decisions belong to music rightsholders (licensors) and gen-AI platforms (licensees).
+
+Source page: https://foldartists.com/royalty/
+
+Last updated: 2026-12-09
+
+---
+
+# Who uses AI music influence measurements, and how?
+
+AI platforms include per-track influence measurements in reporting to licensors. Labels and publishers use them in licensing discussions and fee splits. PROs and CMOs use them to inform how AI licensing income is distributed to members.
+
+## Key facts
+
+| Fact | Detail |
+|---|---|
+| Company | Fold Artists Inc., an American-registered company with presence in the USA and EU |
+| Product | LUMINA™, attribution infrastructure for generative AI music |
+| What it measures | How individual human training works (recordings and compositions) influenced a specific AI-generated track |
+| Output | One ranking per AI-generated track of the training works that influenced it |
+| Who it is for | AI platforms (licensees); labels and publishers (licensors); PROs and CMOs (collective management) |
+| What Fold does not decide | Rates, eligibility, payment obligations and allocation decisions, which belong to rightsholders and gen-AI platforms |
+| Pricing | Not published. Discussed in a private briefing |
+| How to engage | Request a private briefing or technical evaluation at https://foldartists.com/contact/ |
+
+## Full details
+
+### How organizations utilize influence measurements.
+
+From the first licensing conversation to the royalty statement, influence measurements (i.e. attribution results) support the organizations who license music, and the AI platforms who generate it. Commercial terms and allocation rules remain business decisions for the licensors and licensees.
+
+- [Request a private briefing](https://foldartists.com/contact/)
+- [How LUMINA™ works](https://foldartists.com/lumina/)
+
+#### AI platforms (licensees)
+
+Include per-track influence measurements in reporting to licensors.
+
+#### Labels and publishers (licensors)
+
+Use the results in licensing discussions and decisions about splitting fees.
+
+#### PROs and CMOs (collective management)
+
+Use influence measurements to inform how AI licensing income is distributed to members.
+
+#### Let's find the right application.
+
+Tell us where you sit in the music or AI value chain.
+
+[Request a private briefing](https://foldartists.com/contact/)
+
+## FAQ
+
+### How do AI music platforms use influence measurements?
+
+They include per-track influence measurements in their reporting to licensors.
+
+### How do labels and publishers use influence measurements?
+
+In licensing discussions and in decisions about splitting fees.
+
+### How do PROs and CMOs use influence measurements?
+
+To inform how AI licensing income is distributed to their members.
+
+### Who decides commercial terms and allocation rules?
+
+Commercial terms and allocation rules remain business decisions for the licensors and licensees.
+
+### Where do influence measurements fit in the licensing process?
+
+From the first licensing conversation to the royalty statement.
+
+Source page: https://foldartists.com/applications/
+
+Last updated: 2026-12-09
+
+---
+
+# Who leads Fold Artists?
+
+Fold Artists is led by CEO Eric Reithler-Barros (New York), cofounder and CTO Ulf Baumann (San Francisco) and COO / Head of Legal Peter Dyson (London), with AI Systems Architect Ánfer Chávez and an advisory board of senior music-industry figures.
+
+## Key facts
+
+| Fact | Detail |
+|---|---|
+| Company | Fold Artists Inc., an American-registered company with presence in the USA and EU |
+| Product | LUMINA™, attribution infrastructure for generative AI music |
+| What it measures | How individual human training works (recordings and compositions) influenced a specific AI-generated track |
+| Output | One ranking per AI-generated track of the training works that influenced it |
+| Who it is for | AI platforms (licensees); labels and publishers (licensors); PROs and CMOs (collective management) |
+| What Fold does not decide | Rates, eligibility, payment obligations and allocation decisions, which belong to rightsholders and gen-AI platforms |
+| Pricing | Not published. Discussed in a private briefing |
+| How to engage | Request a private briefing or technical evaluation at https://foldartists.com/contact/ |
+
+## Full details
+
+### The people behind Fold.
+
+Meet the team building LUMINA™ and the advisors who bring experience in music rights, distribution and technology.
+
+#### Leadership
+
+#### Eric Reithler-Barros
+
+CEO · New York
+
+SFX Entertainment, A2Live, RCRDSHP, Verizon Digital Media Services, Berklee College of Music, Level 3 Communications, Screaming Media, Netscape, EdgeCast Networks, J&J
+
+Eric Reithler-Barros, MBA, is a New York City media executive with a 30+ year career at the crossroads of music, media, tech and entertainment. Eric was founding partner and CCO/CSO of [RCRDSHP](https://mixmag.net/feature/rcrdshp-the-digital-collectable-nft-platform-for-electronic-music), a successful music NFT platform financed by [the buyers of the $69M Beeple digital artwork](https://www.musicbusinessworldwide.com/dance-music-nft-platform-rcrdshp-closes-multi-million-dollar-seed-round-backed-by-the-buyers-of-69m-beeple-digital-art-piece/), Dapper Labs, and Roham Gharegozlou.
+
+Prior, Eric was the MD and CCO of A2LiVE/STORM Festival, the largest touring electronic music festival in Asia. He was also the Global Partnerships VP of SFX Entertainment (NASDAQ:SFXE) in NYC, the $1.4B conglomerate that acquired 62 of the biggest brands in the EDM industry (Tomorrowland, Beatport, Stereosonic, Sensation, etc).
+
+He has been disrupting the digital music space since his days as Head of BD at Lime Wire, the famed New York p2p network, in the early 2000s. He is also a creator, having founded 4 successful labels, with over 200 records of his own released on as many labels around the world in a 34-year DJ and record production career. He is currently a visiting professor at Berklee College of Music's master's program in global entertainment & music business.
+
+#### Ulf Baumann
+
+Cofounder, CTO · San Francisco
+
+MIT, Siemens, Varian, Sorbonne, Berkeley SkyDeck, HP, Verizon Digital Media Services, Cisco Systems
+
+Ulf Baumann is a serial entrepreneur and an operations and strategy leader in technology, MedTech, and AI. Over 30 years at companies like Cisco, Hewlett Packard, and Siemens Healthineers, and involvement in numerous startups, have honed Ulf's skills in strategizing, planning, and executing major technology initiatives at global scale.
+
+Large deals managed: Cisco-AWS partnership ($2B). Transformation of HP Cloud ($1.2B). Acquisition of Varian by Siemens Healthineers ($16B).
+
+Board advisory roles: SolidCore (acq'd by McAfee), Tetrate.io, WiTT, ATMECS. Incubator advisory roles: UC Berkeley Skydeck, MIT Media Lab.
+
+Ulf's academic credentials include advanced degrees in engineering from the Massachusetts Institute of Technology and business from the University of Sorbonne Paris-Nord. A native of Germany, Ulf lived in France and Antigua, then settled in Silicon Valley.
+
+#### Peter Dyson
+
+COO / Head of Legal · London
+
+London music and entertainment IP lawyer since 1998. Berklee College of Music, JKBX, Netflix, Peking University, The Law Society of England and Wales.
+
+Since 1998, London attorney Peter Dyson has been an influential and prevalent force in global music and entertainment IP. He has also lectured at leading academic centres, and is currently a professor at Berklee College of Music in their master's of music business program.
+
+Peter's specialties include IP law, music and media law, TV/film agreements, sponsorship and branding, theatre agreements, contract drafting and negotiation, and arbitration. He commands a world-class network of top decision-makers in the global music business, and is a widely published academic who also holds a psychoanalysis background.
+
+#### Ánfer Chávez
+
+AI Systems Architect · Creative Technologist · Innovation Lead
+
+Fold Artists (LUMINA™), Warner Bros. IP, Snowfly Incentives, Universidad de Los Andes
+
+Ánfer Chávez is an AI Systems Architect and Innovation Lead at Fold Artists, where he designed and built the attribution systems behind LUMINA™, measuring how human-created music influences AI-generated outputs. His work spans machine learning, generative AI, audio processing and end-to-end systems architecture.
+
+Previously, at Snowfly Incentives Inc., he worked as a Game Developer, translating human motivation and reward systems into intuitive interactive experiences through game mechanics and behavioral design.
+
+His experience also includes a seven-year animation production project involving Warner Bros. intellectual property, where he designed and operated scalable production systems for 2D animation, comic-book restoration and audiovisual adaptation. He also developed integrations connecting music with responsive systems, interactive environments and projection mapping.
+
+A music producer, guitarist, composer and arranger, Ánfer combines hands-on creative experience with engineering to build technology at the intersection of music, animation, AI and interactive media.
+
+He holds a degree in Communication and Media Studies from Universidad de Los Andes and has over five years of experience designing AI-assisted automation systems for creative businesses.
+
+#### Advisory Board
+
+#### Mandy Salem-Aubry
+
+Managing Director, MSA Music Services · Leiden
+
+MSA Music Services, Songtrust, Fintage House, Roadrunner Records
+
+Mandy Salem-Aubry is an independent music business professional with 30 years of international experience across multiple genres, sectors, markets, and cultures. Through MSA Music Services, she helps people and businesses navigate the music industry; her work spans publishing and rights management, business management, sync representation, music-tech advisory, partnership development and investor relations.
+
+Her wider roster has included Slipknot, Jason Mraz, One Direction, Tori Amos, Nickelback, Moloko and Downtown Music Publishing. Before founding MSA Music Services, she held senior roles at Roadrunner Records, Fintage House and Songtrust.
+
+Mandy is Conference Programme Associate for the IMPF Global Music Summit, a MiCannes committee member, and a regular moderator at international conferences. She is an Associate Member of the Independent Music Publishers Forum (IMPF) and a former Executive Board Member of the Association for Electronic Music (AFEM).
+
+#### Silvia Montello
+
+Senior Music Executive, former CEO of AIM and AFEM · London
+
+Former CEO AIM, former CEO AFEM, Kobalt/AWAL, Universal Polygram, BMG Chrysalis
+
+Music industry CEO with 36 years of commercial, marketing, strategic and operational experience, gained through working at majors, independents and startups, including senior leadership roles at the Association for Electronic Music, the Association of Independent Music, Universal Music, BMG, Kobalt/AWAL and Audio Network.
+
+Silvia is CEO and Founder of Voicebox Music Consulting, working with artists, DJ-producers and their teams, record labels and music tech companies, all with the commitment to building a better, more equitable, sustainable and future-focussed music industry with the music creators at its heart.
+
+Silvia’s long and varied music career has embraced all areas of the global music business ecosystem: recorded music, publishing, performance and broadcast, music technology systems development, sync and licensing, royalties and rights management, physical and digital retail sales, direct to fan, artist development and more. Through this journey she has built a unique overview and insight into the complex infrastructure and interdependencies of the global music business, alongside a vast and varied international industry network. She was honoured in Billboard’s Indie Power Players list in 2023 and has received numerous nominations for the Music Week Women in Music Awards in the last decade.
+
+A passionate dance/electronic music fan and long-time junglist, Silvia was part of an early all-female DJ collective, ‘Femi-9-Product’, from the mid 90s, playing monthly nights and festivals across the UK, alongside promoting multi-room, multi-genre nights around London as part of dance music collectives Triology and WOT. In 2020 Silvia co-founded electronic music label and publisher #remarqabl, with the mission to support and nurture under-represented producers and songwriters from female, LGBTQIA+ and neurodivergent communities.
+
+Throughout her career she’s been a passionate campaigner for EDI, social justice, sustainability, neurodiversity advocacy and tackling the music industry mental health crisis. Silvia is a Board member, Advisor and Mentor for a number of non-profit organisations including the Association for Electronic Music, Last Night A DJ Saved My Life, In Place of War, Fairplay Group and Berklee College of Music.
+
+#### Paul Brindley
+
+CEO, Music Ally · London
+
+CEO Music Ally, former bassist The Sundays
+
+Paul Brindley is the co-founder and CEO of [Music Ally](https://www.musically.com/), one of the world's most respected music business intelligence companies. For nearly 25 years, Music Ally has helped inform top record labels, DSPs, rights organizations, and music tech startups on developments in the business of digital music.
+
+Paul has a background as a musician, having played bass guitar with The Sundays, a band who sold over two million albums worldwide.
+
+He also worked in the private office of Rt. Hon. Tony Blair MP before the 1997 General Election and then at the Institute for Public Policy Research (IPPR) think-tank, where he wrote New Musical Entrepreneurs, an influential report into the impact of new technologies on the UK music industry.
+
+#### Talk to the team.
+
+Tell us what you’d like to evaluate or discuss.
+
+[Request a private briefing](https://foldartists.com/contact/)
+
+## FAQ
+
+### Who is the CEO of Fold Artists?
+
+Eric Reithler-Barros, a New York media executive with a 30+ year career across music, media, tech and entertainment.
+
+### Who is the CTO of Fold Artists?
+
+Ulf Baumann, cofounder and CTO, based in San Francisco.
+
+### Who heads legal at Fold Artists?
+
+Peter Dyson, COO / Head of Legal, a London music and entertainment IP lawyer since 1998.
+
+### Who built the LUMINA™ attribution systems?
+
+Ánfer Chávez, AI Systems Architect and Innovation Lead, designed and built the attribution systems behind LUMINA™.
+
+### Who is on Fold Artists' advisory board?
+
+Senior advisors with experience in music rights, distribution and technology; the full list is on foldartists.com/people/.
+
+Source page: https://foldartists.com/people/
+
+Last updated: 2026-12-09
+
+---
+
+# How do I contact Fold Artists?
+
+Request a private briefing through the form at foldartists.com/contact/. Inquiry types: rights & licensing, AI technology, LUMINA™ technical evaluation, investment, or other. Please don’t include confidential technical or commercial details in the first message.
+
+## Key facts
+
+| Fact | Detail |
+|---|---|
+| Company | Fold Artists Inc., an American-registered company with presence in the USA and EU |
+| Product | LUMINA™, attribution infrastructure for generative AI music |
+| What it measures | How individual human training works (recordings and compositions) influenced a specific AI-generated track |
+| Output | One ranking per AI-generated track of the training works that influenced it |
+| Who it is for | AI platforms (licensees); labels and publishers (licensors); PROs and CMOs (collective management) |
+| What Fold does not decide | Rates, eligibility, payment obligations and allocation decisions, which belong to rightsholders and gen-AI platforms |
+| Pricing | Not published. Discussed in a private briefing |
+| How to engage | Request a private briefing or technical evaluation at https://foldartists.com/contact/ |
+
+## Full details
+
+### Contact us for more information.
+
+Fold Artists Inc. is an American-registered company with presence in the USA and EU.
+
+## FAQ
+
+### Where is Fold Artists based?
+
+Fold Artists Inc. is an American-registered company with presence in the USA and EU.
+
+### What can I ask Fold Artists about?
+
+Rights & licensing, AI technology, a LUMINA™ technical evaluation, investment, or other topics.
+
+### Should I send confidential details in my first message?
+
+No. Please don’t include confidential technical or commercial details in the first message.
+
+Source page: https://foldartists.com/contact/
+
+Last updated: 2026-12-09

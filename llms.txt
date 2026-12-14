@@ -1,0 +1,32 @@
+# Fold Artists
+
+> Fold Artists develops LUMINA™, which measures the influence of licensed human recordings and compositions in both AI training and the AI generation of tracks (known as “attribution”). AI platforms and music rightsholders can use these measurements in licensing and royalty reporting.
+
+Fold Artists Inc. is an American-registered company with presence in the USA and EU. Its product, LUMINA™, ranks the human training works (recordings and compositions) that influenced each AI-generated track. Pricing is not published; engagement starts with a private briefing.
+
+## Key facts
+
+| Fact | Detail |
+|---|---|
+| Company | Fold Artists Inc., an American-registered company with presence in the USA and EU |
+| Product | LUMINA™, attribution infrastructure for generative AI music |
+| What it measures | How individual human training works (recordings and compositions) influenced a specific AI-generated track |
+| Output | One ranking per AI-generated track of the training works that influenced it |
+| Who it is for | AI platforms (licensees); labels and publishers (licensors); PROs and CMOs (collective management) |
+| What Fold does not decide | Rates, eligibility, payment obligations and allocation decisions, which belong to rightsholders and gen-AI platforms |
+| Pricing | Not published. Discussed in a private briefing |
+| How to engage | Request a private briefing or technical evaluation at https://foldartists.com/contact/ |
+
+## Pages
+
+- [Fold Artists | Generative AI Music Attribution Technology](https://foldartists.com/): Fold Artists develops proprietary technology for measuring training-data influence in generative AI music, supporting attribution, licensing and future compensation models. Agent version: https://foldartists.com/ai/index.md
+- [LUMINA™ | AI Music Training-Data Influence Measurement | Fold Artists](https://foldartists.com/lumina/): Discover LUMINA™, Fold Artists' proprietary technology for measuring the influence of training works on generative AI music outputs. Agent version: https://foldartists.com/ai/lumina/index.md
+- [The AI Influence Royalty | A Proposition to the Music Industry | Fold Artists](https://foldartists.com/royalty/): The AI Influence Royalty: a new class of music royalty that compensates human creators and rightsholders when their work measurably influences AI-generated music, measured by LUMINA™. Agent version: https://foldartists.com/ai/royalty/index.md
+- [Applications | AI Music Attribution for Licensing & Rights | Fold Artists](https://foldartists.com/applications/): How AI platforms, labels, publishers, PROs and CMOs use training-data influence measurements in licensing, reporting and royalty distribution. Agent version: https://foldartists.com/ai/applications/index.md
+- [People | Leadership & Advisory Board | Fold Artists](https://foldartists.com/people/): Meet the founders, technical leadership and senior music-industry advisors behind Fold Artists and LUMINA™. Agent version: https://foldartists.com/ai/people/index.md
+- [Contact | Request a Private Briefing | Fold Artists](https://foldartists.com/contact/): Request a confidential briefing with Fold Artists on AI music attribution, licensing, LUMINA™ technical evaluation or investment. Agent version: https://foldartists.com/ai/contact/index.md
+
+## Optional
+
+- [Full text of all pages](https://foldartists.com/llms-full.txt)
+- [Agent sitemap](https://foldartists.com/ai/sitemap.xml)
