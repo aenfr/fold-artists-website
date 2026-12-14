@@ -7,12 +7,16 @@ LUMINA™ examines signals within a generative music model to measure how indivi
 | Fact | Detail |
 |---|---|
 | Company | Fold Artists Inc., an American-registered company with presence in the USA and EU |
+| Founded | 2023 |
 | Product | LUMINA™, attribution infrastructure for generative AI music |
 | What it measures | How individual human training works (recordings and compositions) influenced a specific AI-generated track |
 | Output | One ranking per AI-generated track of the training works that influenced it |
 | Who it is for | AI platforms (licensees); labels and publishers (licensors); PROs and CMOs (collective management) |
 | What Fold does not decide | Rates, eligibility, payment obligations and allocation decisions, which belong to rightsholders and gen-AI platforms |
-| Pricing | Not published. Discussed in a private briefing |
+| Pricing | No standard pricing model. Terms are discussed in a private briefing with each interested business |
+| Technical evaluation | Rightsholders are onboarded onto Fold's internal testing framework; an evaluation takes 2 to 3 weeks |
+| IP status | Patent pending |
+| Contact | info@foldmgt.com, or the form at https://foldartists.com/contact/ |
 | How to engage | Request a private briefing or technical evaluation at https://foldartists.com/contact/ |
 
 ## Full details
@@ -48,7 +52,7 @@ In a private technical evaluation, we can discuss the model access required, the
 
 #### Understand what shaped the AI output.
 
-Built on groundbreaking proprietary research, 3rd-party validation, controlled experiments, and confidential industry testing.
+Built on groundbreaking proprietary research, controlled experiments, and confidential industry testing.
 
 [Request a technical evaluation](https://foldartists.com/contact/?inquiry=lumina)
 
@@ -72,7 +76,7 @@ The model access required, the scope of the measurement and how to operationaliz
 
 ### How has LUMINA™ been validated?
 
-It is built on proprietary research, 3rd-party validation, controlled experiments and confidential industry testing.
+It is built on proprietary research, controlled experiments and confidential industry testing.
 
 ### How do I request a technical evaluation?
 
@@ -80,4 +84,4 @@ Use the contact form at foldartists.com/contact/ and choose “LUMINA™ technic
 
 Source page: https://foldartists.com/lumina/
 
-Last updated: 2026-12-08
+Last updated: 2026-12-14

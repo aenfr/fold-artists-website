@@ -7,12 +7,16 @@ The AI Influence Royalty is Fold Artists’ proposal to the music industry: a ne
 | Fact | Detail |
 |---|---|
 | Company | Fold Artists Inc., an American-registered company with presence in the USA and EU |
+| Founded | 2023 |
 | Product | LUMINA™, attribution infrastructure for generative AI music |
 | What it measures | How individual human training works (recordings and compositions) influenced a specific AI-generated track |
 | Output | One ranking per AI-generated track of the training works that influenced it |
 | Who it is for | AI platforms (licensees); labels and publishers (licensors); PROs and CMOs (collective management) |
 | What Fold does not decide | Rates, eligibility, payment obligations and allocation decisions, which belong to rightsholders and gen-AI platforms |
-| Pricing | Not published. Discussed in a private briefing |
+| Pricing | No standard pricing model. Terms are discussed in a private briefing with each interested business |
+| Technical evaluation | Rightsholders are onboarded onto Fold's internal testing framework; an evaluation takes 2 to 3 weeks |
+| IP status | Patent pending |
+| Contact | info@foldmgt.com, or the form at https://foldartists.com/contact/ |
 | How to engage | Request a private briefing or technical evaluation at https://foldartists.com/contact/ |
 
 ## Full details
