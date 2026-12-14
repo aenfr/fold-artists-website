@@ -37,4 +37,4 @@ No. Please don’t include confidential technical or commercial details in the f
 
 Source page: https://foldartists.com/contact/
 
-Last updated: 2026-12-09
+Last updated: 2026-12-08

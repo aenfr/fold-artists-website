@@ -147,4 +147,4 @@ Senior advisors with experience in music rights, distribution and technology; th
 
 Source page: https://foldartists.com/people/
 
-Last updated: 2026-12-09
+Last updated: 2026-12-08

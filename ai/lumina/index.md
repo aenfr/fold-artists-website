@@ -80,4 +80,4 @@ Use the contact form at foldartists.com/contact/ and choose “LUMINA™ technic
 
 Source page: https://foldartists.com/lumina/
 
-Last updated: 2026-12-09
+Last updated: 2026-12-08
