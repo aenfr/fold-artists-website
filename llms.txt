@@ -24,6 +24,21 @@
 - [People | Leadership & Advisory Board | Fold Artists](https://foldartists.com/people/): Meet the founders, technical leadership and senior music-industry advisors behind Fold Artists and LUMINA™.
 - [Contact | Request a Private Briefing | Fold Artists](https://foldartists.com/contact/): Request a confidential briefing with Fold Artists on AI music attribution, licensing, LUMINA™ technical evaluation or investment.
 
+## Questions answered
+
+- [How can a record label measure how its recordings influenced AI-generated music?](https://foldartists.com/ai/q/label-measure-catalogue-influence-on-ai-music/index.md)
+- [How can a music publisher measure how its compositions influenced AI-generated tracks?](https://foldartists.com/ai/q/publisher-measure-composition-influence-on-ai-tracks/index.md)
+- [What is the difference between black-box and white-box AI music attribution?](https://foldartists.com/ai/q/black-box-vs-white-box-ai-music-attribution/index.md)
+- [Why isn't audio similarity enough to decide who gets paid for AI-generated music?](https://foldartists.com/ai/q/why-audio-similarity-is-not-enough-for-ai-music-payments/index.md)
+- [How can an AI music platform report training-data influence to the labels and publishers it licenses from?](https://foldartists.com/ai/q/ai-platform-report-training-influence-to-licensors/index.md)
+- [How can a PRO or CMO distribute AI licensing income fairly to its members?](https://foldartists.com/ai/q/pro-cmo-distribute-ai-licensing-income/index.md)
+- [How can a label or publisher split a fixed AI licensing fee among its artists and songwriters?](https://foldartists.com/ai/q/label-split-fixed-ai-license-fee-among-artists/index.md)
+- [How could an AI music platform calculate the royalties it owes rightsholders for each generated track?](https://foldartists.com/ai/q/ai-platform-calculate-royalties-per-generated-track/index.md)
+- [Should human rightsholders get paid when an AI-generated song is streamed?](https://foldartists.com/ai/q/royalty-when-ai-song-is-streamed/index.md)
+- [Is there a royalty for when an AI-generated song is influenced by my music?](https://foldartists.com/ai/q/royalty-when-ai-song-is-influenced-by-my-music/index.md)
+- [Who decides AI music royalty rates: the attribution provider or the rightsholders?](https://foldartists.com/ai/q/who-decides-ai-music-royalty-rates/index.md)
+- [How do I start a LUMINA™ technical evaluation?](https://foldartists.com/ai/q/start-a-lumina-technical-evaluation/index.md)
+
 ## Optional
 
 - [Full text of all pages](https://foldartists.com/llms-full.txt)

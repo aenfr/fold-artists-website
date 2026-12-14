@@ -88,6 +88,18 @@ Last updated: 2026-12-09
 - [Who uses AI music influence measurements, and how?](https://foldartists.com/ai/applications/)
 - [Who leads Fold Artists?](https://foldartists.com/ai/people/)
 - [How do I contact Fold Artists?](https://foldartists.com/ai/contact/)
+- [How can a record label measure how its recordings influenced AI-generated music?](https://foldartists.com/ai/q/label-measure-catalogue-influence-on-ai-music/)
+- [How can a music publisher measure how its compositions influenced AI-generated tracks?](https://foldartists.com/ai/q/publisher-measure-composition-influence-on-ai-tracks/)
+- [What is the difference between black-box and white-box AI music attribution?](https://foldartists.com/ai/q/black-box-vs-white-box-ai-music-attribution/)
+- [Why isn't audio similarity enough to decide who gets paid for AI-generated music?](https://foldartists.com/ai/q/why-audio-similarity-is-not-enough-for-ai-music-payments/)
+- [How can an AI music platform report training-data influence to the labels and publishers it licenses from?](https://foldartists.com/ai/q/ai-platform-report-training-influence-to-licensors/)
+- [How can a PRO or CMO distribute AI licensing income fairly to its members?](https://foldartists.com/ai/q/pro-cmo-distribute-ai-licensing-income/)
+- [How can a label or publisher split a fixed AI licensing fee among its artists and songwriters?](https://foldartists.com/ai/q/label-split-fixed-ai-license-fee-among-artists/)
+- [How could an AI music platform calculate the royalties it owes rightsholders for each generated track?](https://foldartists.com/ai/q/ai-platform-calculate-royalties-per-generated-track/)
+- [Should human rightsholders get paid when an AI-generated song is streamed?](https://foldartists.com/ai/q/royalty-when-ai-song-is-streamed/)
+- [Is there a royalty for when an AI-generated song is influenced by my music?](https://foldartists.com/ai/q/royalty-when-ai-song-is-influenced-by-my-music/)
+- [Who decides AI music royalty rates: the attribution provider or the rightsholders?](https://foldartists.com/ai/q/who-decides-ai-music-royalty-rates/)
+- [How do I start a LUMINA™ technical evaluation?](https://foldartists.com/ai/q/start-a-lumina-technical-evaluation/)
 
 ---
 
@@ -542,3 +554,586 @@ No. Please don’t include confidential technical or commercial details in the f
 Source page: https://foldartists.com/contact/
 
 Last updated: 2026-12-08
+
+---
+
+# How can a record label measure how its recordings influenced AI-generated music?
+
+With training-data influence measurement. LUMINA™ examines signals within a generative music model and, for each AI-generated track, ranks the training works (human recordings and compositions) that influenced it, so a label can see where its catalogue shaped the output.
+
+## Key facts
+
+| Fact | Detail |
+|---|---|
+| Who this is for | Labels (licensors) |
+| Company | Fold Artists Inc., an American-registered company with presence in the USA and EU |
+| Product | LUMINA™, attribution infrastructure for generative AI music |
+| What it measures | How individual human training works (recordings and compositions) influenced a specific AI-generated track |
+| Output | One ranking per AI-generated track of the training works that influenced it |
+| Who it is for | AI platforms (licensees); labels and publishers (licensors); PROs and CMOs (collective management) |
+| What Fold does not decide | Rates, eligibility, payment obligations and allocation decisions, which belong to rightsholders and gen-AI platforms |
+| Pricing | Not published. Discussed in a private briefing |
+| How to engage | Request a private briefing or technical evaluation at https://foldartists.com/contact/ |
+
+## Full details
+
+#### What the label gets
+
+For an AI-generated track, LUMINA™ ranks the training works that influenced its creation: one ranking per output, covering the human recordings and compositions in the model’s training data.
+
+#### Why not audio similarity
+
+A human work can sound similar to an AI track without having influenced the model at all. And a work that shaped the model’s learning may leave little obvious resemblance in the finished output.
+
+#### How labels use the results
+
+Labels and publishers use the results in licensing discussions and decisions about splitting fees.
+
+#### Next step
+
+Request a LUMINA™ technical evaluation at https://foldartists.com/contact/?inquiry=lumina
+
+## FAQ
+
+### Does this work from audio alone?
+
+LUMINA™ examines signals within the generative model itself; the model access required is discussed in a private technical evaluation.
+
+### Does it cover compositions too?
+
+Yes. The ranking covers the human recordings and compositions in the model’s training data.
+
+### Who sets what the label is paid?
+
+Rates and allocation decisions belong to the rightsholders and the gen-AI platforms, not Fold.
+
+Source page: https://foldartists.com/lumina/
+
+Last updated: 2026-12-14
+
+---
+
+# How can a music publisher measure how its compositions influenced AI-generated tracks?
+
+LUMINA™ measures the influence of licensed human recordings and compositions in both AI training and the AI generation of tracks. For each AI-generated track it ranks the training works that influenced it, which publishers can use in licensing and royalty reporting.
+
+## Key facts
+
+| Fact | Detail |
+|---|---|
+| Who this is for | Music publishers (licensors) |
+| Company | Fold Artists Inc., an American-registered company with presence in the USA and EU |
+| Product | LUMINA™, attribution infrastructure for generative AI music |
+| What it measures | How individual human training works (recordings and compositions) influenced a specific AI-generated track |
+| Output | One ranking per AI-generated track of the training works that influenced it |
+| Who it is for | AI platforms (licensees); labels and publishers (licensors); PROs and CMOs (collective management) |
+| What Fold does not decide | Rates, eligibility, payment obligations and allocation decisions, which belong to rightsholders and gen-AI platforms |
+| Pricing | Not published. Discussed in a private briefing |
+| How to engage | Request a private briefing or technical evaluation at https://foldartists.com/contact/ |
+
+## Full details
+
+#### What is measured
+
+LUMINA™ measures the influence of licensed human recordings and compositions, in both AI training and the AI generation of tracks. This process is known in the AI world as “attribution”.
+
+#### How publishers use it
+
+Labels and publishers use the results in licensing discussions and decisions about splitting fees. When fees are set by contract, rightsholders can use attribution results to distribute the proceeds among their artists, songwriters and other beneficiaries.
+
+#### Next step
+
+Request a LUMINA™ technical evaluation at https://foldartists.com/contact/?inquiry=lumina
+
+## FAQ
+
+### Is this the same as detecting a copied melody?
+
+No. The AI Influence Royalty proposal recognizes influence itself, unlike royalties tied to copying a work.
+
+### Can songwriters be paid from the results?
+
+Rightsholders can use attribution results to distribute license proceeds among artists, songwriters and other beneficiaries.
+
+Source page: https://foldartists.com/lumina/
+
+Last updated: 2026-12-14
+
+---
+
+# What is the difference between black-box and white-box AI music attribution?
+
+Black-box (“sounds like”) attribution compares the musical characteristics of human and AI-generated recordings. White-box (“shaped by”) attribution asks which human works in the model’s training influenced the AI-generated track. LUMINA™ takes the causal, white-box approach.
+
+## Key facts
+
+| Fact | Detail |
+|---|---|
+| Company | Fold Artists Inc., an American-registered company with presence in the USA and EU |
+| Product | LUMINA™, attribution infrastructure for generative AI music |
+| What it measures | How individual human training works (recordings and compositions) influenced a specific AI-generated track |
+| Output | One ranking per AI-generated track of the training works that influenced it |
+| Who it is for | AI platforms (licensees); labels and publishers (licensors); PROs and CMOs (collective management) |
+| What Fold does not decide | Rates, eligibility, payment obligations and allocation decisions, which belong to rightsholders and gen-AI platforms |
+| Pricing | Not published. Discussed in a private briefing |
+| How to engage | Request a private briefing or technical evaluation at https://foldartists.com/contact/ |
+
+## Full details
+
+#### Sounds like (black box)
+
+Audio similarity: what two recordings, one human and one AI-generated, have in common.
+
+#### Shaped by (white box)
+
+Training-data influence: how the model learned from the human works it was trained on, and which of them shaped this output.
+
+#### Why it matters
+
+A human work can sound similar to an AI track without having influenced the model at all. And a work that shaped the model’s learning may leave little obvious resemblance in the finished output. That distinction matters when influence informs payment.
+
+#### Next step
+
+Request a LUMINA™ technical evaluation at https://foldartists.com/contact/?inquiry=lumina
+
+## FAQ
+
+### Which approach does LUMINA™ use?
+
+The causal or “shaped by” (white box) approach.
+
+### Why does the difference matter?
+
+Because influence and resemblance can diverge, and that distinction matters when influence informs payment.
+
+Source page: https://foldartists.com/lumina/
+
+Last updated: 2026-12-14
+
+---
+
+# Why isn't audio similarity enough to decide who gets paid for AI-generated music?
+
+Because resemblance and influence are different. A human work can sound similar to an AI track without having influenced the model at all, and a work that shaped the model’s learning may leave little obvious resemblance in the output.
+
+## Key facts
+
+| Fact | Detail |
+|---|---|
+| Company | Fold Artists Inc., an American-registered company with presence in the USA and EU |
+| Product | LUMINA™, attribution infrastructure for generative AI music |
+| What it measures | How individual human training works (recordings and compositions) influenced a specific AI-generated track |
+| Output | One ranking per AI-generated track of the training works that influenced it |
+| Who it is for | AI platforms (licensees); labels and publishers (licensors); PROs and CMOs (collective management) |
+| What Fold does not decide | Rates, eligibility, payment obligations and allocation decisions, which belong to rightsholders and gen-AI platforms |
+| Pricing | Not published. Discussed in a private briefing |
+| How to engage | Request a private briefing or technical evaluation at https://foldartists.com/contact/ |
+
+## Full details
+
+#### Causal influence is different than musical resemblance
+
+Audio similarity describes what two recordings have in common. Training-data influence describes how the model learned from the human works it was trained on, and which of them shaped the output.
+
+That distinction matters when influence informs payment.
+
+#### Next step
+
+Request a LUMINA™ technical evaluation at https://foldartists.com/contact/?inquiry=lumina
+
+## FAQ
+
+### What does Fold Artists measure instead?
+
+Training-data influence: which human training works shaped a specific AI-generated track.
+
+### Is the output a single score?
+
+It is a ranking of the training works that influenced the track: one ranking per output.
+
+Source page: https://foldartists.com/lumina/
+
+Last updated: 2026-12-14
+
+---
+
+# How can an AI music platform report training-data influence to the labels and publishers it licenses from?
+
+By including per-track influence measurements in its reporting to licensors. LUMINA™ ranks, for each generated track, the licensed training works that influenced it, and the platform can share those results in licensing and royalty reporting.
+
+## Key facts
+
+| Fact | Detail |
+|---|---|
+| Who this is for | AI music platforms (licensees) |
+| Company | Fold Artists Inc., an American-registered company with presence in the USA and EU |
+| Product | LUMINA™, attribution infrastructure for generative AI music |
+| What it measures | How individual human training works (recordings and compositions) influenced a specific AI-generated track |
+| Output | One ranking per AI-generated track of the training works that influenced it |
+| Who it is for | AI platforms (licensees); labels and publishers (licensors); PROs and CMOs (collective management) |
+| What Fold does not decide | Rates, eligibility, payment obligations and allocation decisions, which belong to rightsholders and gen-AI platforms |
+| Pricing | Not published. Discussed in a private briefing |
+| How to engage | Request a private briefing or technical evaluation at https://foldartists.com/contact/ |
+
+## Full details
+
+#### What the platform reports
+
+Per-track influence measurements, included in reporting to licensors.
+
+#### Why licensors may ask for it
+
+Rightsholders may ask an AI licensee to run LUMINA™ across its generations as a license compliance condition.
+
+#### Who decides the terms
+
+Commercial terms and allocation rules remain business decisions for the licensors and licensees.
+
+#### Next step
+
+Request a LUMINA™ technical evaluation at https://foldartists.com/contact/?inquiry=lumina
+
+## FAQ
+
+### Does Fold set the royalty rate?
+
+No. Rates, eligibility and payment obligations belong to rightsholders and gen-AI platforms.
+
+### Is it measured per track?
+
+Yes. LUMINA™ produces one ranking per AI-generated output.
+
+Source page: https://foldartists.com/applications/
+
+Last updated: 2026-12-14
+
+---
+
+# How can a PRO or CMO distribute AI licensing income fairly to its members?
+
+PROs and CMOs can use influence measurements to inform how AI licensing income is distributed to members. When license payments are set by contract, attribution results can guide how those proceeds are shared across the members whose works influenced the AI output.
+
+## Key facts
+
+| Fact | Detail |
+|---|---|
+| Who this is for | PROs and CMOs (collective management) |
+| Company | Fold Artists Inc., an American-registered company with presence in the USA and EU |
+| Product | LUMINA™, attribution infrastructure for generative AI music |
+| What it measures | How individual human training works (recordings and compositions) influenced a specific AI-generated track |
+| Output | One ranking per AI-generated track of the training works that influenced it |
+| Who it is for | AI platforms (licensees); labels and publishers (licensors); PROs and CMOs (collective management) |
+| What Fold does not decide | Rates, eligibility, payment obligations and allocation decisions, which belong to rightsholders and gen-AI platforms |
+| Pricing | Not published. Discussed in a private briefing |
+| How to engage | Request a private briefing or technical evaluation at https://foldartists.com/contact/ |
+
+## Full details
+
+#### Role of influence measurements
+
+PROs and CMOs use influence measurements to inform how AI licensing income is distributed to members.
+
+#### When the fee is fixed by contract
+
+Licensing payments set by contractual terms could take the form of fixed fees, guarantees or revenue shares; rightsholders can then use attribution results to distribute those proceeds among their artists, songwriters and other beneficiaries.
+
+#### Who decides
+
+Allocation rules remain business decisions for the licensors and licensees.
+
+#### Next step
+
+Request a private briefing at https://foldartists.com/contact/?inquiry=rights
+
+## FAQ
+
+### Does Fold decide the distribution rules?
+
+No. Allocation decisions belong to the rightsholders and platforms.
+
+### Can this work with a flat license fee?
+
+Yes. Attribution results can inform how a fixed fee, guarantee or revenue share is distributed.
+
+Source page: https://foldartists.com/applications/
+
+Last updated: 2026-12-14
+
+---
+
+# How can a label or publisher split a fixed AI licensing fee among its artists and songwriters?
+
+The licensing contract sets the fee; the rightsholder then uses LUMINA™ attribution results internally to share it across its own stakeholders (musicians, songwriters, members) according to how their works influenced the AI outputs.
+
+## Key facts
+
+| Fact | Detail |
+|---|---|
+| Company | Fold Artists Inc., an American-registered company with presence in the USA and EU |
+| Product | LUMINA™, attribution infrastructure for generative AI music |
+| What it measures | How individual human training works (recordings and compositions) influenced a specific AI-generated track |
+| Output | One ranking per AI-generated track of the training works that influenced it |
+| Who it is for | AI platforms (licensees); labels and publishers (licensors); PROs and CMOs (collective management) |
+| What Fold does not decide | Rates, eligibility, payment obligations and allocation decisions, which belong to rightsholders and gen-AI platforms |
+| Pricing | Not published. Discussed in a private briefing |
+| How to engage | Request a private briefing or technical evaluation at https://foldartists.com/contact/ |
+
+## Full details
+
+#### Scenario 2 of the AI Influence Royalty
+
+The licensing agreement sets a contractual fee based on whatever is agreeable to licensor and licensee. Rightsholders use LUMINA™ attribution results internally to fairly distribute the check.
+
+The fee could take the form of fixed fees, guarantees or revenue shares.
+
+This is useful for rightsholders who want to distribute license fees fairly to their members or creators.
+
+#### Next step
+
+Request a private briefing at https://foldartists.com/contact/?inquiry=rights
+
+## FAQ
+
+### Does the AI platform need to agree?
+
+The fee is agreed with the platform; the internal split using attribution results is the rightsholder’s own decision.
+
+### What kinds of fees does this apply to?
+
+Fixed fees, guarantees or revenue shares set by contract.
+
+Source page: https://foldartists.com/royalty/
+
+Last updated: 2026-12-14
+
+---
+
+# How could an AI music platform calculate the royalties it owes rightsholders for each generated track?
+
+Under usage-based licensing, the platform (licensee) pays rightsholders (licensors) royalties calculated from the influence of their licensed works on each AI track generated, measured by the LUMINA™ attribution engine.
+
+## Key facts
+
+| Fact | Detail |
+|---|---|
+| Company | Fold Artists Inc., an American-registered company with presence in the USA and EU |
+| Product | LUMINA™, attribution infrastructure for generative AI music |
+| What it measures | How individual human training works (recordings and compositions) influenced a specific AI-generated track |
+| Output | One ranking per AI-generated track of the training works that influenced it |
+| Who it is for | AI platforms (licensees); labels and publishers (licensors); PROs and CMOs (collective management) |
+| What Fold does not decide | Rates, eligibility, payment obligations and allocation decisions, which belong to rightsholders and gen-AI platforms |
+| Pricing | Not published. Discussed in a private briefing |
+| How to engage | Request a private briefing or technical evaluation at https://foldartists.com/contact/ |
+
+## Full details
+
+#### Scenario 1 of the AI Influence Royalty
+
+Influence, measured by the LUMINA™ attribution engine, informs what the gen-AI platform pays rightsholders for usage of their human training data.
+
+AI platforms use LUMINA™ to measure the influence of licensed works across generated outputs, informing royalty payments to their licensors.
+
+This would most likely come about by rightsholders asking an AI licensee to run LUMINA™ across its generations as a license compliance condition.
+
+#### Next step
+
+Request a private briefing at https://foldartists.com/contact/?inquiry=rights
+
+## FAQ
+
+### Who sets the rate per track?
+
+Rates and payment obligations belong to rightsholders and gen-AI platforms.
+
+### Why would a platform run it?
+
+Most likely because rightsholders ask for it as a license compliance condition.
+
+Source page: https://foldartists.com/royalty/
+
+Last updated: 2026-12-14
+
+---
+
+# Should human rightsholders get paid when an AI-generated song is streamed?
+
+Fold Artists proposes yes: when a fully or partially AI track earns money on streaming, social media or other channels, a second and separate royalty could flow to the rightsholders whose works shaped it. This requires cooperation across the value chain.
+
+## Key facts
+
+| Fact | Detail |
+|---|---|
+| Company | Fold Artists Inc., an American-registered company with presence in the USA and EU |
+| Product | LUMINA™, attribution infrastructure for generative AI music |
+| What it measures | How individual human training works (recordings and compositions) influenced a specific AI-generated track |
+| Output | One ranking per AI-generated track of the training works that influenced it |
+| Who it is for | AI platforms (licensees); labels and publishers (licensors); PROs and CMOs (collective management) |
+| What Fold does not decide | Rates, eligibility, payment obligations and allocation decisions, which belong to rightsholders and gen-AI platforms |
+| Pricing | Not published. Discussed in a private briefing |
+| How to engage | Request a private briefing or technical evaluation at https://foldartists.com/contact/ |
+
+## Full details
+
+#### Scenario 3 of the AI Influence Royalty
+
+A fully AI or co-created song monetizes by being streamed. A second royalty should be paid to the human rightsholders who influenced its creation.
+
+Some rightsholders currently license training data only on a “walled garden” basis that keeps AI tracks on the generating platform. Where rightsholders allow legitimate routes out, particularly for co-created works, Fold’s technology can measure and attribute this downstream royalty.
+
+#### A thesis, not a prescription
+
+Licensing norms in AI music are still being debated and tested around the world.
+
+#### Next step
+
+Request a private briefing at https://foldartists.com/contact/?inquiry=rights
+
+## FAQ
+
+### Does this royalty exist today?
+
+It is Fold Artists’ proposal to the music industry; it requires cooperation across the value chain.
+
+### Does it apply to co-created songs?
+
+Yes, fully AI or co-created tracks that earn revenue after release.
+
+Source page: https://foldartists.com/royalty/
+
+Last updated: 2026-12-14
+
+---
+
+# Is there a royalty for when an AI-generated song is influenced by my music?
+
+Fold Artists has proposed one: the AI Influence Royalty, a new class of royalty that pays human creators and rightsholders when their work measurably influences an AI-generated track. Unlike royalties tied to copying a work, it would recognize influence itself.
+
+## Key facts
+
+| Fact | Detail |
+|---|---|
+| Who this is for | Artists, songwriters and their rightsholders |
+| Company | Fold Artists Inc., an American-registered company with presence in the USA and EU |
+| Product | LUMINA™, attribution infrastructure for generative AI music |
+| What it measures | How individual human training works (recordings and compositions) influenced a specific AI-generated track |
+| Output | One ranking per AI-generated track of the training works that influenced it |
+| Who it is for | AI platforms (licensees); labels and publishers (licensors); PROs and CMOs (collective management) |
+| What Fold does not decide | Rates, eligibility, payment obligations and allocation decisions, which belong to rightsholders and gen-AI platforms |
+| Pricing | Not published. Discussed in a private briefing |
+| How to engage | Request a private briefing or technical evaluation at https://foldartists.com/contact/ |
+
+## Full details
+
+#### What the proposal covers
+
+Three ways measured influence can inform payment. Two support AI licensing agreements. The third applies when an AI-generated track earns revenue after release.
+
+#### Who decides
+
+Rates, eligibility, payment obligations and allocation decisions belong to music rightsholders (licensors) and gen-AI platforms (licensees).
+
+Our belief is straightforward: when human creativity contributes measurable value to AI-generated music, its creators deserve the opportunity to share in that value.
+
+#### Next step
+
+Request a private briefing at https://foldartists.com/contact/?inquiry=rights
+
+## FAQ
+
+### Is it different from a copyright claim?
+
+Yes. It would recognize influence itself, unlike royalties tied to copying a work.
+
+Source page: https://foldartists.com/royalty/
+
+Last updated: 2026-12-14
+
+---
+
+# Who decides AI music royalty rates: the attribution provider or the rightsholders?
+
+The rightsholders and the AI platforms. Rates, eligibility, payment obligations and allocation decisions belong to music rightsholders (licensors) and gen-AI platforms (licensees). Fold Artists provides the influence measurement that can inform those decisions.
+
+## Key facts
+
+| Fact | Detail |
+|---|---|
+| Company | Fold Artists Inc., an American-registered company with presence in the USA and EU |
+| Product | LUMINA™, attribution infrastructure for generative AI music |
+| What it measures | How individual human training works (recordings and compositions) influenced a specific AI-generated track |
+| Output | One ranking per AI-generated track of the training works that influenced it |
+| Who it is for | AI platforms (licensees); labels and publishers (licensors); PROs and CMOs (collective management) |
+| What Fold does not decide | Rates, eligibility, payment obligations and allocation decisions, which belong to rightsholders and gen-AI platforms |
+| Pricing | Not published. Discussed in a private briefing |
+| How to engage | Request a private briefing or technical evaluation at https://foldartists.com/contact/ |
+
+## Full details
+
+#### A thesis, not a prescription
+
+Licensing norms in AI music are still being debated and tested around the world. Commercial terms and allocation rules remain business decisions for the licensors and licensees.
+
+#### Next step
+
+Request a private briefing at https://foldartists.com/contact/?inquiry=rights
+
+## FAQ
+
+### What does Fold Artists provide?
+
+Influence measurements (attribution results) from LUMINA™.
+
+### Where can measurements be used?
+
+From the first licensing conversation to the royalty statement.
+
+Source page: https://foldartists.com/royalty/
+
+Last updated: 2026-12-14
+
+---
+
+# How do I start a LUMINA™ technical evaluation?
+
+Request it through the contact form at foldartists.com/contact/ and choose “LUMINA™ technical evaluation”. In a private technical evaluation, Fold discusses the model access required, the scope of the measurement and how to operationalize the results.
+
+## Key facts
+
+| Fact | Detail |
+|---|---|
+| Company | Fold Artists Inc., an American-registered company with presence in the USA and EU |
+| Product | LUMINA™, attribution infrastructure for generative AI music |
+| What it measures | How individual human training works (recordings and compositions) influenced a specific AI-generated track |
+| Output | One ranking per AI-generated track of the training works that influenced it |
+| Who it is for | AI platforms (licensees); labels and publishers (licensors); PROs and CMOs (collective management) |
+| What Fold does not decide | Rates, eligibility, payment obligations and allocation decisions, which belong to rightsholders and gen-AI platforms |
+| Pricing | Not published. Discussed in a private briefing |
+| How to engage | Request a private briefing or technical evaluation at https://foldartists.com/contact/ |
+
+## Full details
+
+#### What is covered
+
+The model access required, the scope of the measurement and how to operationalize the results.
+
+#### What to send first
+
+A few lines about your organisation and what you’d like to discuss. Please don’t include confidential technical or commercial details in this first message.
+
+#### Next step
+
+Request a LUMINA™ technical evaluation at https://foldartists.com/contact/?inquiry=lumina
+
+## FAQ
+
+### Is there a public price?
+
+No. Pricing is not published; it is discussed in a private briefing.
+
+### Who is it for?
+
+AI platforms, labels and publishers, and PROs and CMOs.
+
+Source page: https://foldartists.com/contact/
+
+Last updated: 2026-12-14
